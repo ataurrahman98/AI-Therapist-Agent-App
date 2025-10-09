@@ -34,7 +34,7 @@ import AnxietyGames from "@/components/games/anxiety-games";
 
 function Dashboard() {
   const [currentTime, setCurrentTime] = useState(new Date());
-  const [showMoodModal, setShowMoodModal] = useState(false)
+  const [showMoodModal, setShowMoodModal] = useState(false);
 
   useEffect(() => {
     const time = setInterval(() => setCurrentTime(new Date()), 1000);
@@ -232,10 +232,12 @@ function Dashboard() {
                justify-between"
                 >
                   <div>
-                    <CardTitle>Today's Overview</CardTitle>
+                    <CardTitle>Today&apos;s Overview</CardTitle>
                     <CardDescription>
-                      Your wellhess metrics for{" "}
-                      {format(new Date(), "MMMM dd, yyyy")}
+                      {`Your wellness metrics for ${format(
+                        new Date(),
+                        "MMMM dd, yyyy"
+                      )}`}
                     </CardDescription>
                   </div>
                 </div>
@@ -271,24 +273,24 @@ function Dashboard() {
           >
             <div
               className="lg:col-span-3
-            space-y-6" >
+            space-y-6"
+            >
               {/* anxiey games */}
-              <AnxietyGames/>
+              <AnxietyGames />
             </div>
           </div>
         </div>
       </Container>
       {/* mood traking modal */}
-      <Dialog open={showMoodModal} 
-      onOpenChange={setShowMoodModal}>
-       <DialogContent className="sm:max-w-[425px]">
-       <DialogHeader>
-        <DialogTitle>How are you feeling</DialogTitle>
-        <DialogDescription>
-          Move the slider to track your current mood
-        </DialogDescription>
-       </DialogHeader>
-       </DialogContent>
+      <Dialog open={showMoodModal} onOpenChange={setShowMoodModal}>
+        <DialogContent className="sm:max-w-[425px]">
+          <DialogHeader>
+            <DialogTitle>How are you feeling</DialogTitle>
+            <DialogDescription>
+              Move the slider to track your current mood
+            </DialogDescription>
+          </DialogHeader>
+        </DialogContent>
       </Dialog>
     </div>
   );

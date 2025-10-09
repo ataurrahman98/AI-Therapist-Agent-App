@@ -1,14 +1,20 @@
 import { ThemeProvider as NextThemesProvider } from "next-themes";
 import { ReactNode } from "react";
-import React from 'react'
 
- function ThemeProvider({children}: {
-    children: ReactNode
- }) {
+interface ThemeProviderProps {
+  children: ReactNode;
+}
+
+function ThemeProvider({ children }: ThemeProviderProps) {
   return (
-    <NextThemesProvider attribute="class"
-    defaultTheme="system" enableSystem>
+    <NextThemesProvider 
+      attribute="class"
+      defaultTheme="system" 
+      enableSystem
+    >
+      {children}
     </NextThemesProvider>
   );
 }
+
 export default ThemeProvider;

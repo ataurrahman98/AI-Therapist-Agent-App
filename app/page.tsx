@@ -162,7 +162,7 @@ const Home = () => {
           leading-relaxed tracking-wide"
           >
             Experience a new way of emotional support. Our AI companion is here
-            to listen, understand, and guide you through life's journey.
+            to listen, understand, and guide you through life&apos;s journey.
           </p>
           {/* Emotion slider */}
           <motion.div
@@ -177,7 +177,7 @@ const Home = () => {
                 className="text-sm
            text-muted-foreground/80 font-medium"
               >
-                Whatever you're feeling, we're here to listen
+               Whatever you&apos;re feeling, we&apos;re here to listen
               </p>
               <div
                 className="flex justify-between
@@ -235,7 +235,7 @@ const Home = () => {
                 className="text-sm
            text-muted-foreground animate-pulse"
               >
-                Slide to express how you're feeling today
+                Slide to express how you&apos;re feeling today
               </p>
             </div>
           </motion.div>
